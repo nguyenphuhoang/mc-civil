@@ -1,0 +1,115 @@
+{
+  "version": "1.5.3-local.3",
+  "package_version": "1.5.0",
+  "trim_size_pt": [
+    504,
+    720
+  ],
+  "total_pdf_pages": 130,
+  "page_count": 130,
+  "appendix_a_folio": 119,
+  "appendix_b_folio": 120,
+  "about_author_folio": 122,
+  "chapters": [
+    {
+      "id": "front",
+      "title": "Front Matter",
+      "printed_folio": "i",
+      "start_page": 1,
+      "end_page": 8,
+      "pages": 8,
+      "blank_verso_after": false
+    },
+    {
+      "id": "ch01",
+      "title": "Chapter 1: Why Deterministic Design Is Not Enough",
+      "printed_folio": "1",
+      "start_page": 9,
+      "end_page": 22,
+      "pages": 14,
+      "blank_verso_after": false
+    },
+    {
+      "id": "ch02",
+      "title": "Chapter 2: Probability Distributions & Correlated Data in Python",
+      "printed_folio": "15",
+      "start_page": 23,
+      "end_page": 36,
+      "pages": 14,
+      "blank_verso_after": false
+    },
+    {
+      "id": "ch03",
+      "title": "Chapter 3: Vectorized Monte Carlo Engine & FORM Primer",
+      "printed_folio": "29",
+      "start_page": 37,
+      "end_page": 49,
+      "pages": 13,
+      "blank_verso_after": true
+    },
+    {
+      "id": "ch04",
+      "title": "Chapter 4: Structural Beams & Columns Under Uncertainty",
+      "printed_folio": "43",
+      "start_page": 51,
+      "end_page": 65,
+      "pages": 15,
+      "blank_verso_after": true
+    },
+    {
+      "id": "ch05",
+      "title": "Chapter 5: Geotechnical Reliability: Foundations & Infinite Slopes",
+      "printed_folio": "59",
+      "start_page": 67,
+      "end_page": 79,
+      "pages": 13,
+      "blank_verso_after": true
+    },
+    {
+      "id": "ch06",
+      "title": "Chapter 6: Variance Reduction: Making Rare Events Fast",
+      "printed_folio": "73",
+      "start_page": 81,
+      "end_page": 91,
+      "pages": 11,
+      "blank_verso_after": true
+    },
+    {
+      "id": "ch07",
+      "title": "Chapter 7: Global Sensitivity Analysis",
+      "printed_folio": "85",
+      "start_page": 93,
+      "end_page": 104,
+      "pages": 12,
+      "blank_verso_after": false
+    },
+    {
+      "id": "ch08",
+      "title": "Chapter 8: Surrogate Modeling & Single-Objective RBDO",
+      "printed_folio": "97",
+      "start_page": 105,
+      "end_page": 115,
+      "pages": 11,
+      "blank_verso_after": true
+    },
+    {
+      "id": "ch09",
+      "title": "Chapter 9: Capstone: Urban Flood Risk",
+      "printed_folio": "109",
+      "start_page": 117,
+      "end_page": 125,
+      "pages": 9,
+      "blank_verso_after": true
+    },
+    {
+      "id": "back",
+      "title": "Appendices & Back Matter",
+      "printed_folio": "119",
+      "start_page": 127,
+      "end_page": 130,
+      "pages": 4,
+      "blank_verso_after": false
+    }
+  ],
+  "references_folio": 121
+}

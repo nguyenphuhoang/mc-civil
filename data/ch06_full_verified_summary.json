@@ -1,0 +1,1664 @@
+{
+  "we61_qmc": {
+    "mu_ref": 163.42439241581926,
+    "n_list": [
+      64,
+      128,
+      256,
+      512,
+      1024,
+      2048,
+      4096
+    ],
+    "rmse_mcs": [
+      4.933383576882144,
+      3.2316919532440207,
+      2.522862737596282,
+      1.5817207990909976,
+      1.2041734542795144,
+      0.8809664627273729,
+      0.5935536843776146
+    ],
+    "rmse_lhs": [
+      0.3895958077753573,
+      0.20142746779053444,
+      0.10416218416600097,
+      0.07584084228206356,
+      0.04603616442530394,
+      0.03543237407192681,
+      0.026138296739812602
+    ],
+    "rmse_sob": [
+      0.39706278022240976,
+      0.17222227214307745,
+      0.11010654307612829,
+      0.04292455668804818,
+      0.023843730611877844,
+      0.010453030251094458,
+      0.004987885616256143
+    ]
+  },
+  "we62_rc_col": {
+    "form_beta": 4.895225667729219,
+    "form_pf": 4.909649149316913e-07,
+    "is": {
+      "pf": 5.818056998412282e-07,
+      "beta": 4.861735325794827,
+      "se_pf": 9.962388885332647e-09,
+      "cov": 0.017123223247986968,
+      "n_eval": 20000,
+      "n_fail": 10219,
+      "ess": 2913.836846503356
+    },
+    "ce": {
+      "pf": 5.99890406015305e-07,
+      "beta": 4.85567377939626,
+      "cov": 0.023847023704550864,
+      "n_eval": 27000,
+      "mu_final": [
+        -2.1015844548952836,
+        0.007805198471404874,
+        -0.28580162719369234,
+        -1.8243627275371745,
+        0.47157105675135663,
+        3.3288670497694275
+      ],
+      "sig_final": [
+        0.8302485394910536,
+        1.1400515900811121,
+        0.98724204230512,
+        0.881530209087835,
+        1.054236780416616,
+        0.8810771334001773
+      ]
+    },
+    "sus": {
+      "converged": true,
+      "pf": 7.693333333333336e-07,
+      "beta": 4.806147152922207,
+      "cov_approx": 0.2312779867868965,
+      "n_eval": 19200,
+      "n_levels": 7,
+      "levels": [
+        {
+          "level": 0,
+          "threshold": 1589.1730432099673,
+          "p_cond": 0.1,
+          "n_fail": 300,
+          "gamma": 0.0,
+          "n_chains": 300,
+          "chain_len": 10,
+          "accepted": 1497,
+          "proposed": 2700,
+          "n_samples": 3000
+        },
+        {
+          "level": 1,
+          "threshold": 1139.2951892827427,
+          "p_cond": 0.1,
+          "n_fail": 300,
+          "gamma": 1.8814814814814815,
+          "n_chains": 300,
+          "chain_len": 10,
+          "accepted": 1169,
+          "proposed": 2700,
+          "n_samples": 3000
+        },
+        {
+          "level": 2,
+          "threshold": 808.2895116896707,
+          "p_cond": 0.1,
+          "n_fail": 300,
+          "gamma": 2.118518518518518,
+          "n_chains": 300,
+          "chain_len": 10,
+          "accepted": 1009,
+          "proposed": 2700,
+          "n_samples": 3000
+        },
+        {
+          "level": 3,
+          "threshold": 524.6799235272756,
+          "p_cond": 0.1,
+          "n_fail": 300,
+          "gamma": 2.148148148148148,
+          "n_chains": 300,
+          "chain_len": 10,
+          "accepted": 898,
+          "proposed": 2700,
+          "n_samples": 3000
+        },
+        {
+          "level": 4,
+          "threshold": 292.77259039993487,
+          "p_cond": 0.1,
+          "n_fail": 300,
+          "gamma": 2.177777777777777,
+          "n_chains": 300,
+          "chain_len": 10,
+          "accepted": 817,
+          "proposed": 2700,
+          "n_samples": 3000
+        },
+        {
+          "level": 5,
+          "threshold": 24.230751770011466,
+          "p_cond": 0.1,
+          "n_fail": 300,
+          "gamma": 3.2962962962962954,
+          "n_chains": 300,
+          "chain_len": 10,
+          "accepted": 766,
+          "proposed": 2700,
+          "n_samples": 3000
+        },
+        {
+          "level": 6,
+          "threshold": 0.0,
+          "p_cond": 0.7693333333333333,
+          "n_fail": 2308,
+          "gamma": 5.232005289468149,
+          "accepted": 0,
+          "proposed": 0,
+          "n_samples": 3000,
+          "n_chains": 300,
+          "chain_len": 10
+        }
+      ],
+      "accept_rate": 0.38,
+      "n_accept": 6156,
+      "n_proposals": 16200,
+      "n_chains": 300,
+      "chain_len": 10,
+      "n_level_actual": 3000,
+      "seed": 20260612
+    },
+    "n_crude_equiv": 5862066459,
+    "speedup_is": 293103.32295,
+    "cov_note": "SubSim cov_approx uses the recorded within-level chain factors (1 + gamma). It omits between-level dependence. The empirical COV in replication uses 32 independent runs.",
+    "replication": {
+      "empirical_cov": 0.6161210248291374,
+      "mean_pf": 6.615833333333337e-07,
+      "mean_chain_cov": 0.23668547022904138,
+      "n_level": 3000,
+      "proposal_std": 1.0,
+      "p0": 0.1,
+      "runs": [
+        {
+          "seed": 73001,
+          "pf": 4.650000000000002e-07,
+          "cov_approx": 0.23296748264972164,
+          "n_accept": 6051,
+          "n_proposals": 16200
+        },
+        {
+          "seed": 73002,
+          "pf": 7.670000000000003e-07,
+          "cov_approx": 0.2329617627206041,
+          "n_accept": 6055,
+          "n_proposals": 16200
+        },
+        {
+          "seed": 73003,
+          "pf": 3.8400000000000016e-07,
+          "cov_approx": 0.23639624327572664,
+          "n_accept": 6133,
+          "n_proposals": 16200
+        },
+        {
+          "seed": 73004,
+          "pf": 6.793333333333336e-07,
+          "cov_approx": 0.23717105825652568,
+          "n_accept": 6107,
+          "n_proposals": 16200
+        },
+        {
+          "seed": 73005,
+          "pf": 4.826666666666669e-07,
+          "cov_approx": 0.23883462748167741,
+          "n_accept": 6151,
+          "n_proposals": 16200
+        },
+        {
+          "seed": 73006,
+          "pf": 4.433333333333335e-07,
+          "cov_approx": 0.24177489822700696,
+          "n_accept": 6032,
+          "n_proposals": 16200
+        },
+        {
+          "seed": 73007,
+          "pf": 4.1000000000000015e-07,
+          "cov_approx": 0.23315658584387927,
+          "n_accept": 6074,
+          "n_proposals": 16200
+        },
+        {
+          "seed": 73008,
+          "pf": 5.250000000000003e-07,
+          "cov_approx": 0.2379435495638357,
+          "n_accept": 6111,
+          "n_proposals": 16200
+        },
+        {
+          "seed": 73009,
+          "pf": 8.233333333333336e-07,
+          "cov_approx": 0.23602844730040604,
+          "n_accept": 6131,
+          "n_proposals": 16200
+        },
+        {
+          "seed": 73010,
+          "pf": 1.1200000000000005e-06,
+          "cov_approx": 0.23337463191371438,
+          "n_accept": 5406,
+          "n_proposals": 13500
+        },
+        {
+          "seed": 73011,
+          "pf": 3.9566666666666683e-07,
+          "cov_approx": 0.236870422093992,
+          "n_accept": 6140,
+          "n_proposals": 16200
+        },
+        {
+          "seed": 73012,
+          "pf": 1.9266666666666675e-07,
+          "cov_approx": 0.24127786044300986,
+          "n_accept": 5841,
+          "n_proposals": 16200
+        },
+        {
+          "seed": 73013,
+          "pf": 8.040000000000004e-07,
+          "cov_approx": 0.23311797761082104,
+          "n_accept": 6089,
+          "n_proposals": 16200
+        },
+        {
+          "seed": 73014,
+          "pf": 1.1133333333333338e-06,
+          "cov_approx": 0.23787913678838746,
+          "n_accept": 5336,
+          "n_proposals": 13500
+        },
+        {
+          "seed": 73015,
+          "pf": 6.176666666666669e-07,
+          "cov_approx": 0.24093442366416648,
+          "n_accept": 6070,
+          "n_proposals": 16200
+        },
+        {
+          "seed": 73016,
+          "pf": 6.776666666666669e-07,
+          "cov_approx": 0.23421593986881753,
+          "n_accept": 6072,
+          "n_proposals": 16200
+        },
+        {
+          "seed": 73017,
+          "pf": 3.856666666666668e-07,
+          "cov_approx": 0.24572822225528335,
+          "n_accept": 6055,
+          "n_proposals": 16200
+        },
+        {
+          "seed": 73018,
+          "pf": 6.023333333333337e-07,
+          "cov_approx": 0.23885480029636727,
+          "n_accept": 6107,
+          "n_proposals": 16200
+        },
+        {
+          "seed": 73019,
+          "pf": 2.2133333333333343e-06,
+          "cov_approx": 0.21979024980011064,
+          "n_accept": 5401,
+          "n_proposals": 13500
+        },
+        {
+          "seed": 73020,
+          "pf": 4.243333333333335e-07,
+          "cov_approx": 0.24436854118977666,
+          "n_accept": 6007,
+          "n_proposals": 16200
+        },
+        {
+          "seed": 73021,
+          "pf": 1.4400000000000004e-06,
+          "cov_approx": 0.22996436176450435,
+          "n_accept": 5443,
+          "n_proposals": 13500
+        },
+        {
+          "seed": 73022,
+          "pf": 2.3800000000000007e-07,
+          "cov_approx": 0.23819742081505532,
+          "n_accept": 5924,
+          "n_proposals": 16200
+        },
+        {
+          "seed": 73023,
+          "pf": 4.2200000000000015e-07,
+          "cov_approx": 0.23948772327275317,
+          "n_accept": 6121,
+          "n_proposals": 16200
+        },
+        {
+          "seed": 73024,
+          "pf": 6.750000000000003e-07,
+          "cov_approx": 0.24188446266443744,
+          "n_accept": 6209,
+          "n_proposals": 16200
+        },
+        {
+          "seed": 73025,
+          "pf": 3.176666666666668e-07,
+          "cov_approx": 0.23675165151686312,
+          "n_accept": 6113,
+          "n_proposals": 16200
+        },
+        {
+          "seed": 73026,
+          "pf": 1.0900000000000004e-06,
+          "cov_approx": 0.23137577493359585,
+          "n_accept": 5295,
+          "n_proposals": 13500
+        },
+        {
+          "seed": 73027,
+          "pf": 7.140000000000003e-07,
+          "cov_approx": 0.23311644815560503,
+          "n_accept": 6267,
+          "n_proposals": 16200
+        },
+        {
+          "seed": 73028,
+          "pf": 2.3800000000000007e-07,
+          "cov_approx": 0.24032263123741213,
+          "n_accept": 6042,
+          "n_proposals": 16200
+        },
+        {
+          "seed": 73029,
+          "pf": 5.763333333333336e-07,
+          "cov_approx": 0.238318367788521,
+          "n_accept": 6175,
+          "n_proposals": 16200
+        },
+        {
+          "seed": 73030,
+          "pf": 3.706666666666668e-07,
+          "cov_approx": 0.24061824622659575,
+          "n_accept": 6002,
+          "n_proposals": 16200
+        },
+        {
+          "seed": 73031,
+          "pf": 5.393333333333336e-07,
+          "cov_approx": 0.2415614790295499,
+          "n_accept": 6057,
+          "n_proposals": 16200
+        },
+        {
+          "seed": 73032,
+          "pf": 1.0233333333333338e-06,
+          "cov_approx": 0.22868961868060056,
+          "n_accept": 5544,
+          "n_proposals": 13500
+        }
+      ]
+    }
+  },
+  "we63_bimodal": {
+    "pf_exact": 0.00046525815807105003,
+    "beta_exact": 3.3107339528527415,
+    "is_single": {
+      "pf": 0.00022840486119259063,
+      "beta": 3.504881988626308,
+      "se_pf": 3.232598076450646e-06,
+      "cov": 0.014152930281658604,
+      "n_eval": 20000,
+      "n_fail": 9910,
+      "ess": 3995.2788543174456
+    },
+    "pf_mix_is": 0.00046764114809174354,
+    "beta_mix_is": 3.3093039860838407,
+    "sus": {
+      "converged": true,
+      "pf": 0.0003617500000000001,
+      "beta": 3.380515478153119,
+      "cov_approx": 0.15542578232001525,
+      "n_eval": 14800,
+      "n_levels": 4,
+      "levels": [
+        {
+          "level": 0,
+          "threshold": 1.855359655432938,
+          "p_cond": 0.1,
+          "n_fail": 400,
+          "gamma": 0.0,
+          "n_chains": 400,
+          "chain_len": 10,
+          "accepted": 2290,
+          "proposed": 3600,
+          "n_samples": 4000
+        },
+        {
+          "level": 1,
+          "threshold": 0.9361958168496392,
+          "p_cond": 0.1,
+          "n_fail": 400,
+          "gamma": 3.1388888888888884,
+          "n_chains": 400,
+          "chain_len": 10,
+          "accepted": 2256,
+          "proposed": 3600,
+          "n_samples": 4000
+        },
+        {
+          "level": 2,
+          "threshold": 0.23751488935711107,
+          "p_cond": 0.1,
+          "n_fail": 400,
+          "gamma": 3.388888888888889,
+          "n_chains": 400,
+          "chain_len": 10,
+          "accepted": 2077,
+          "proposed": 3600,
+          "n_samples": 4000
+        },
+        {
+          "level": 3,
+          "threshold": 0.0,
+          "p_cond": 0.36175,
+          "n_fail": 1447,
+          "gamma": 5.165872311420823,
+          "accepted": 0,
+          "proposed": 0,
+          "n_samples": 4000,
+          "n_chains": 400,
+          "chain_len": 10
+        }
+      ],
+      "accept_rate": 0.6132407407407408,
+      "n_accept": 6623,
+      "n_proposals": 10800,
+      "n_chains": 400,
+      "chain_len": 10,
+      "n_level_actual": 4000,
+      "seed": 20260632
+    },
+    "subsim_gamma_verified": {
+      "seed": 20260623,
+      "n_level": 4000,
+      "n_chains": 400,
+      "chain_len": 10,
+      "n_eval": 14800,
+      "n_levels": 4,
+      "pf": 0.0005095000000000001,
+      "beta": 3.2852276590171337,
+      "cov_gamma0": 0.08361026931212179,
+      "cov_with_gamma": 0.15353027427887336,
+      "accept_rate": 0.6042592592592593,
+      "n_accept": 6526,
+      "n_proposals": 10800,
+      "levels": [
+        {
+          "level": 0,
+          "threshold": 1.854801044011435,
+          "p_cond": 0.1,
+          "n_fail": 400,
+          "gamma": 0.0,
+          "n_chains": 400,
+          "chain_len": 10
+        },
+        {
+          "level": 1,
+          "threshold": 0.9291432036234203,
+          "p_cond": 0.1,
+          "n_fail": 400,
+          "gamma": 3.6888888888888887,
+          "n_chains": 400,
+          "chain_len": 10
+        },
+        {
+          "level": 2,
+          "threshold": 0.20862848008183116,
+          "p_cond": 0.1,
+          "n_fail": 400,
+          "gamma": 3.1611111111111105,
+          "n_chains": 400,
+          "chain_len": 10
+        },
+        {
+          "level": 3,
+          "threshold": 0.0,
+          "p_cond": 0.5095,
+          "n_fail": 2038,
+          "gamma": 4.85450347575475
+        }
+      ]
+    },
+    "cov_note": "SubSim cov_approx uses the recorded within-level chain factors (1 + gamma). It omits between-level dependence. The empirical COV in replication uses 32 independent runs.",
+    "replication": {
+      "empirical_cov": 0.18394773822506366,
+      "mean_pf": 0.00046700000000000013,
+      "mean_chain_cov": 0.15674658297872185,
+      "n_level": 4000,
+      "proposal_std": 1.0,
+      "p0": 0.1,
+      "runs": [
+        {
+          "seed": 73001,
+          "pf": 0.0004117500000000001,
+          "cov_approx": 0.15680917163329963,
+          "n_accept": 6759,
+          "n_proposals": 10800
+        },
+        {
+          "seed": 73002,
+          "pf": 0.0005122500000000001,
+          "cov_approx": 0.15900099282696634,
+          "n_accept": 6790,
+          "n_proposals": 10800
+        },
+        {
+          "seed": 73003,
+          "pf": 0.0004947500000000002,
+          "cov_approx": 0.15382608346194815,
+          "n_accept": 6817,
+          "n_proposals": 10800
+        },
+        {
+          "seed": 73004,
+          "pf": 0.0005257500000000002,
+          "cov_approx": 0.15287129244659356,
+          "n_accept": 6733,
+          "n_proposals": 10800
+        },
+        {
+          "seed": 73005,
+          "pf": 0.0004465000000000001,
+          "cov_approx": 0.15885479638651373,
+          "n_accept": 6640,
+          "n_proposals": 10800
+        },
+        {
+          "seed": 73006,
+          "pf": 0.0003837500000000001,
+          "cov_approx": 0.15790030456093784,
+          "n_accept": 6642,
+          "n_proposals": 10800
+        },
+        {
+          "seed": 73007,
+          "pf": 0.0006230000000000002,
+          "cov_approx": 0.1622317698407605,
+          "n_accept": 6749,
+          "n_proposals": 10800
+        },
+        {
+          "seed": 73008,
+          "pf": 0.0005225000000000001,
+          "cov_approx": 0.15557938469391336,
+          "n_accept": 6726,
+          "n_proposals": 10800
+        },
+        {
+          "seed": 73009,
+          "pf": 0.0005200000000000002,
+          "cov_approx": 0.15631510477957183,
+          "n_accept": 6816,
+          "n_proposals": 10800
+        },
+        {
+          "seed": 73010,
+          "pf": 0.0005050000000000001,
+          "cov_approx": 0.16035604485475027,
+          "n_accept": 6681,
+          "n_proposals": 10800
+        },
+        {
+          "seed": 73011,
+          "pf": 0.0005110000000000002,
+          "cov_approx": 0.15130374341640868,
+          "n_accept": 6806,
+          "n_proposals": 10800
+        },
+        {
+          "seed": 73012,
+          "pf": 0.0004622500000000001,
+          "cov_approx": 0.16060563699760658,
+          "n_accept": 6687,
+          "n_proposals": 10800
+        },
+        {
+          "seed": 73013,
+          "pf": 0.0005485000000000002,
+          "cov_approx": 0.15530318609257984,
+          "n_accept": 6716,
+          "n_proposals": 10800
+        },
+        {
+          "seed": 73014,
+          "pf": 0.0006937500000000001,
+          "cov_approx": 0.15284699127978876,
+          "n_accept": 6723,
+          "n_proposals": 10800
+        },
+        {
+          "seed": 73015,
+          "pf": 0.0003700000000000001,
+          "cov_approx": 0.15596655444885352,
+          "n_accept": 6727,
+          "n_proposals": 10800
+        },
+        {
+          "seed": 73016,
+          "pf": 0.00041550000000000007,
+          "cov_approx": 0.1599259811681329,
+          "n_accept": 6616,
+          "n_proposals": 10800
+        },
+        {
+          "seed": 73017,
+          "pf": 0.0005622500000000001,
+          "cov_approx": 0.15640052810983648,
+          "n_accept": 6688,
+          "n_proposals": 10800
+        },
+        {
+          "seed": 73018,
+          "pf": 0.0004980000000000001,
+          "cov_approx": 0.15688703617663372,
+          "n_accept": 6628,
+          "n_proposals": 10800
+        },
+        {
+          "seed": 73019,
+          "pf": 0.00047025000000000013,
+          "cov_approx": 0.1591874970557394,
+          "n_accept": 6677,
+          "n_proposals": 10800
+        },
+        {
+          "seed": 73020,
+          "pf": 0.0003602500000000001,
+          "cov_approx": 0.16102100376655712,
+          "n_accept": 6659,
+          "n_proposals": 10800
+        },
+        {
+          "seed": 73021,
+          "pf": 0.0003930000000000001,
+          "cov_approx": 0.15523547805041202,
+          "n_accept": 6701,
+          "n_proposals": 10800
+        },
+        {
+          "seed": 73022,
+          "pf": 0.0004575000000000001,
+          "cov_approx": 0.15597538186131338,
+          "n_accept": 6690,
+          "n_proposals": 10800
+        },
+        {
+          "seed": 73023,
+          "pf": 0.0005050000000000001,
+          "cov_approx": 0.15250150458630934,
+          "n_accept": 6810,
+          "n_proposals": 10800
+        },
+        {
+          "seed": 73024,
+          "pf": 0.00048425000000000014,
+          "cov_approx": 0.16180504302040913,
+          "n_accept": 6720,
+          "n_proposals": 10800
+        },
+        {
+          "seed": 73025,
+          "pf": 0.0005822500000000002,
+          "cov_approx": 0.1554025260802939,
+          "n_accept": 6753,
+          "n_proposals": 10800
+        },
+        {
+          "seed": 73026,
+          "pf": 0.00042575000000000013,
+          "cov_approx": 0.15408575678109437,
+          "n_accept": 6751,
+          "n_proposals": 10800
+        },
+        {
+          "seed": 73027,
+          "pf": 0.0004017500000000001,
+          "cov_approx": 0.15145442986750202,
+          "n_accept": 6648,
+          "n_proposals": 10800
+        },
+        {
+          "seed": 73028,
+          "pf": 0.0003810000000000001,
+          "cov_approx": 0.15641161573719647,
+          "n_accept": 6785,
+          "n_proposals": 10800
+        },
+        {
+          "seed": 73029,
+          "pf": 0.00038525000000000007,
+          "cov_approx": 0.15598934568695963,
+          "n_accept": 6807,
+          "n_proposals": 10800
+        },
+        {
+          "seed": 73030,
+          "pf": 0.00026825000000000004,
+          "cov_approx": 0.15781748157257322,
+          "n_accept": 6607,
+          "n_proposals": 10800
+        },
+        {
+          "seed": 73031,
+          "pf": 0.0003940000000000001,
+          "cov_approx": 0.1579259150456162,
+          "n_accept": 6683,
+          "n_proposals": 10800
+        },
+        {
+          "seed": 73032,
+          "pf": 0.0004290000000000001,
+          "cov_approx": 0.15809307303202738,
+          "n_accept": 6695,
+          "n_proposals": 10800
+        }
+      ]
+    }
+  },
+  "we64_scaling": {
+    "betas": [
+      2.326,
+      3.09,
+      3.719,
+      4.265,
+      4.753,
+      5.199
+    ],
+    "n_crude": [
+      4395.881446379906,
+      44365.250452307904,
+      444370.99774084013,
+      4446574.35646521,
+      44351185.24760164,
+      443638030.55837506
+    ],
+    "n_is": [
+      119,
+      155,
+      187,
+      215,
+      240,
+      263
+    ],
+    "n_sus": [
+      2560.0000000000005,
+      5760.0,
+      10240.000000000002,
+      23040.0,
+      23040.0,
+      31359.999999999996
+    ],
+    "is_rule": "Linear standard normal half-space, unit-covariance shift to MPP. Minimum N = ceil((exp(beta^2)*Phi(-2*beta)/Phi(-beta)^2-1)/0.15^2)."
+  },
+  "we65_rc_beam": {
+    "is": {
+      "pf": 4.2885838274176934e-05,
+      "beta": 3.927673123883667,
+      "se_pf": 6.525740691176975e-07,
+      "cov": 0.015216539897055835,
+      "n_eval": 20000,
+      "n_fail": 10278,
+      "ess": 3552.000280685873
+    },
+    "ce": {
+      "pf": 4.074939522626844e-05,
+      "beta": 3.93994941980609,
+      "cov": 0.0310168237555531,
+      "n_eval": 24000,
+      "mu_final": [
+        -0.2433962090683953,
+        -1.1504231106513414,
+        -0.43236439578474145,
+        -0.4475235014610939,
+        -1.2988323873588634,
+        0.7837154462366094,
+        2.4053819967678556
+      ],
+      "sig_final": [
+        1.1025271443866806,
+        0.882408689804486,
+        0.9795514514649174,
+        1.0551896025718446,
+        1.010390850718452,
+        0.9351418887449402,
+        0.8045707550205109
+      ]
+    },
+    "sus": {
+      "converged": true,
+      "pf": 3.686666666666668e-05,
+      "beta": 3.9639058782297347,
+      "cov_approx": 0.18310409683263223,
+      "n_eval": 13800,
+      "n_levels": 5,
+      "levels": [
+        {
+          "level": 0,
+          "threshold": 116.55898397642784,
+          "p_cond": 0.1,
+          "n_fail": 300,
+          "gamma": 0.0,
+          "n_chains": 300,
+          "chain_len": 10,
+          "accepted": 1497,
+          "proposed": 2700,
+          "n_samples": 3000
+        },
+        {
+          "level": 1,
+          "threshold": 77.11733639595877,
+          "p_cond": 0.1,
+          "n_fail": 300,
+          "gamma": 1.8962962962962957,
+          "n_chains": 300,
+          "chain_len": 10,
+          "accepted": 1084,
+          "proposed": 2700,
+          "n_samples": 3000
+        },
+        {
+          "level": 2,
+          "threshold": 45.05803422119703,
+          "p_cond": 0.1,
+          "n_fail": 300,
+          "gamma": 2.1777777777777776,
+          "n_chains": 300,
+          "chain_len": 10,
+          "accepted": 1031,
+          "proposed": 2700,
+          "n_samples": 3000
+        },
+        {
+          "level": 3,
+          "threshold": 12.861615278899421,
+          "p_cond": 0.1,
+          "n_fail": 300,
+          "gamma": 2.1259259259259253,
+          "n_chains": 300,
+          "chain_len": 10,
+          "accepted": 893,
+          "proposed": 2700,
+          "n_samples": 3000
+        },
+        {
+          "level": 4,
+          "threshold": 0.0,
+          "p_cond": 0.36866666666666664,
+          "n_fail": 1106,
+          "gamma": 4.127852111264086,
+          "accepted": 0,
+          "proposed": 0,
+          "n_samples": 3000,
+          "n_chains": 300,
+          "chain_len": 10
+        }
+      ],
+      "accept_rate": 0.41712962962962963,
+      "n_accept": 4505,
+      "n_proposals": 10800,
+      "n_chains": 300,
+      "chain_len": 10,
+      "n_level_actual": 3000,
+      "seed": 20260653
+    },
+    "subsim_gamma_verified": {
+      "seed": 20260625,
+      "n_level": 3000,
+      "n_chains": 300,
+      "chain_len": 10,
+      "n_eval": 13800,
+      "n_levels": 5,
+      "pf": 6.403333333333335e-05,
+      "beta": 3.8301471223417614,
+      "cov_gamma0": 0.11039578286261856,
+      "cov_with_gamma": 0.18618693191387573,
+      "accept_rate": 0.4300925925925926,
+      "n_accept": 4645,
+      "n_proposals": 10800,
+      "levels": [
+        {
+          "level": 0,
+          "threshold": 116.30913937989206,
+          "p_cond": 0.1,
+          "n_fail": 300,
+          "gamma": 0.0,
+          "n_chains": 300,
+          "chain_len": 10
+        },
+        {
+          "level": 1,
+          "threshold": 72.89122981821478,
+          "p_cond": 0.1,
+          "n_fail": 300,
+          "gamma": 2.3629629629629623,
+          "n_chains": 300,
+          "chain_len": 10
+        },
+        {
+          "level": 2,
+          "threshold": 39.47923447490325,
+          "p_cond": 0.1,
+          "n_fail": 300,
+          "gamma": 2.162962962962962,
+          "n_chains": 300,
+          "chain_len": 10
+        },
+        {
+          "level": 3,
+          "threshold": 5.9462492556270945,
+          "p_cond": 0.1,
+          "n_fail": 300,
+          "gamma": 2.7111111111111104,
+          "n_chains": 300,
+          "chain_len": 10
+        },
+        {
+          "level": 4,
+          "threshold": 0.0,
+          "p_cond": 0.6403333333333333,
+          "n_fail": 1921,
+          "gamma": 4.097838195371485
+        }
+      ]
+    },
+    "cov_note": "SubSim cov_approx uses the recorded within-level chain factors (1 + gamma). It omits between-level dependence. The empirical COV in replication uses 32 independent runs.",
+    "replication": {
+      "empirical_cov": 0.36213498801586264,
+      "mean_pf": 4.3037500000000016e-05,
+      "mean_chain_cov": 0.1843334997537518,
+      "n_level": 3000,
+      "proposal_std": 1.0,
+      "p0": 0.1,
+      "runs": [
+        {
+          "seed": 73001,
+          "pf": 3.270000000000001e-05,
+          "cov_approx": 0.18939563984741598,
+          "n_accept": 4578,
+          "n_proposals": 10800
+        },
+        {
+          "seed": 73002,
+          "pf": 5.100000000000002e-05,
+          "cov_approx": 0.18401686564965106,
+          "n_accept": 4649,
+          "n_proposals": 10800
+        },
+        {
+          "seed": 73003,
+          "pf": 4.5766666666666684e-05,
+          "cov_approx": 0.1831044980101132,
+          "n_accept": 4795,
+          "n_proposals": 10800
+        },
+        {
+          "seed": 73004,
+          "pf": 2.956666666666668e-05,
+          "cov_approx": 0.18810857108375234,
+          "n_accept": 4416,
+          "n_proposals": 10800
+        },
+        {
+          "seed": 73005,
+          "pf": 5.153333333333335e-05,
+          "cov_approx": 0.1849380629128289,
+          "n_accept": 4661,
+          "n_proposals": 10800
+        },
+        {
+          "seed": 73006,
+          "pf": 3.9333333333333345e-05,
+          "cov_approx": 0.18322872713202873,
+          "n_accept": 4616,
+          "n_proposals": 10800
+        },
+        {
+          "seed": 73007,
+          "pf": 4.203333333333335e-05,
+          "cov_approx": 0.18192597635732108,
+          "n_accept": 4589,
+          "n_proposals": 10800
+        },
+        {
+          "seed": 73008,
+          "pf": 3.5633333333333343e-05,
+          "cov_approx": 0.18246072763680066,
+          "n_accept": 4630,
+          "n_proposals": 10800
+        },
+        {
+          "seed": 73009,
+          "pf": 3.956666666666668e-05,
+          "cov_approx": 0.1836773178997496,
+          "n_accept": 4589,
+          "n_proposals": 10800
+        },
+        {
+          "seed": 73010,
+          "pf": 4.343333333333335e-05,
+          "cov_approx": 0.18219412251257508,
+          "n_accept": 4519,
+          "n_proposals": 10800
+        },
+        {
+          "seed": 73011,
+          "pf": 4.136666666666668e-05,
+          "cov_approx": 0.1837466445193106,
+          "n_accept": 4725,
+          "n_proposals": 10800
+        },
+        {
+          "seed": 73012,
+          "pf": 3.440000000000001e-05,
+          "cov_approx": 0.18156039169042185,
+          "n_accept": 4551,
+          "n_proposals": 10800
+        },
+        {
+          "seed": 73013,
+          "pf": 3.0066666666666678e-05,
+          "cov_approx": 0.18246608163374461,
+          "n_accept": 4507,
+          "n_proposals": 10800
+        },
+        {
+          "seed": 73014,
+          "pf": 8.75666666666667e-05,
+          "cov_approx": 0.18762962550720672,
+          "n_accept": 4761,
+          "n_proposals": 10800
+        },
+        {
+          "seed": 73015,
+          "pf": 2.8466666666666676e-05,
+          "cov_approx": 0.18047308683182658,
+          "n_accept": 4528,
+          "n_proposals": 10800
+        },
+        {
+          "seed": 73016,
+          "pf": 3.9400000000000016e-05,
+          "cov_approx": 0.18467276229627247,
+          "n_accept": 4650,
+          "n_proposals": 10800
+        },
+        {
+          "seed": 73017,
+          "pf": 2.7666666666666677e-05,
+          "cov_approx": 0.18853042264466605,
+          "n_accept": 4483,
+          "n_proposals": 10800
+        },
+        {
+          "seed": 73018,
+          "pf": 3.783333333333335e-05,
+          "cov_approx": 0.19158071055822423,
+          "n_accept": 4587,
+          "n_proposals": 10800
+        },
+        {
+          "seed": 73019,
+          "pf": 2.3366666666666674e-05,
+          "cov_approx": 0.18990749926502085,
+          "n_accept": 4391,
+          "n_proposals": 10800
+        },
+        {
+          "seed": 73020,
+          "pf": 4.1233333333333344e-05,
+          "cov_approx": 0.18806905136473365,
+          "n_accept": 4561,
+          "n_proposals": 10800
+        },
+        {
+          "seed": 73021,
+          "pf": 4.023333333333335e-05,
+          "cov_approx": 0.18470336837638565,
+          "n_accept": 4612,
+          "n_proposals": 10800
+        },
+        {
+          "seed": 73022,
+          "pf": 3.7700000000000015e-05,
+          "cov_approx": 0.18858498756701267,
+          "n_accept": 4509,
+          "n_proposals": 10800
+        },
+        {
+          "seed": 73023,
+          "pf": 4.946666666666668e-05,
+          "cov_approx": 0.18003576044679653,
+          "n_accept": 4712,
+          "n_proposals": 10800
+        },
+        {
+          "seed": 73024,
+          "pf": 4.2966666666666677e-05,
+          "cov_approx": 0.1813828368134977,
+          "n_accept": 4651,
+          "n_proposals": 10800
+        },
+        {
+          "seed": 73025,
+          "pf": 6.940000000000002e-05,
+          "cov_approx": 0.18342765845360579,
+          "n_accept": 4715,
+          "n_proposals": 10800
+        },
+        {
+          "seed": 73026,
+          "pf": 8.84666666666667e-05,
+          "cov_approx": 0.1813369496579622,
+          "n_accept": 4723,
+          "n_proposals": 10800
+        },
+        {
+          "seed": 73027,
+          "pf": 3.4100000000000016e-05,
+          "cov_approx": 0.1804771581061077,
+          "n_accept": 4458,
+          "n_proposals": 10800
+        },
+        {
+          "seed": 73028,
+          "pf": 2.8933333333333343e-05,
+          "cov_approx": 0.18276549467120815,
+          "n_accept": 4465,
+          "n_proposals": 10800
+        },
+        {
+          "seed": 73029,
+          "pf": 4.370000000000001e-05,
+          "cov_approx": 0.1864796044840293,
+          "n_accept": 4564,
+          "n_proposals": 10800
+        },
+        {
+          "seed": 73030,
+          "pf": 3.696666666666667e-05,
+          "cov_approx": 0.18487466051759205,
+          "n_accept": 4525,
+          "n_proposals": 10800
+        },
+        {
+          "seed": 73031,
+          "pf": 6.910000000000001e-05,
+          "cov_approx": 0.18474843532724125,
+          "n_accept": 4666,
+          "n_proposals": 10800
+        },
+        {
+          "seed": 73032,
+          "pf": 3.423333333333334e-05,
+          "cov_approx": 0.1781682923449548,
+          "n_accept": 4529,
+          "n_proposals": 10800
+        }
+      ]
+    }
+  },
+  "we66_footing": {
+    "form_beta": 4.350728449687268,
+    "is": {
+      "pf": 5.644683992199888e-06,
+      "beta": 4.390878372105805,
+      "se_pf": 1.0539927968805158e-07,
+      "cov": 0.018672308287531716,
+      "n_eval": 20000,
+      "n_fail": 9370,
+      "ess": 2508.543698282558
+    },
+    "ce": {
+      "pf": 5.381319214814196e-06,
+      "beta": 4.401255329278291,
+      "cov": 0.05674048321045404,
+      "n_eval": 27000,
+      "mu_final": [
+        -0.05445277673999581,
+        -3.1599861813460595,
+        -0.46393795184890024,
+        -1.724040372044605,
+        0.7041438939240184,
+        0.9715392412125768
+      ],
+      "sig_final": [
+        0.7355748970041525,
+        0.4023392002939402,
+        1.0370577354547956,
+        0.779489353782357,
+        1.003175067137375,
+        1.061628683322782
+      ]
+    },
+    "sus": {
+      "converged": true,
+      "pf": 1.0333333333333337e-05,
+      "beta": 4.257563826705049,
+      "cov_approx": 0.21342154783841194,
+      "n_eval": 13800,
+      "n_levels": 5,
+      "levels": [
+        {
+          "level": 0,
+          "threshold": 4421.750135100931,
+          "p_cond": 0.1,
+          "n_fail": 300,
+          "gamma": 0.0,
+          "n_chains": 300,
+          "chain_len": 10,
+          "accepted": 1647,
+          "proposed": 2700,
+          "n_samples": 3000
+        },
+        {
+          "level": 1,
+          "threshold": 2401.569918023242,
+          "p_cond": 0.1,
+          "n_fail": 300,
+          "gamma": 2.148148148148148,
+          "n_chains": 300,
+          "chain_len": 10,
+          "accepted": 1329,
+          "proposed": 2700,
+          "n_samples": 3000
+        },
+        {
+          "level": 2,
+          "threshold": 1324.985628292152,
+          "p_cond": 0.1,
+          "n_fail": 300,
+          "gamma": 2.7629629629629626,
+          "n_chains": 300,
+          "chain_len": 10,
+          "accepted": 1126,
+          "proposed": 2700,
+          "n_samples": 3000
+        },
+        {
+          "level": 3,
+          "threshold": 599.9124272359554,
+          "p_cond": 0.1,
+          "n_fail": 300,
+          "gamma": 2.54074074074074,
+          "n_chains": 300,
+          "chain_len": 10,
+          "accepted": 979,
+          "proposed": 2700,
+          "n_samples": 3000
+        },
+        {
+          "level": 4,
+          "threshold": 0.0,
+          "p_cond": 0.10333333333333333,
+          "n_fail": 310,
+          "gamma": 2.869768557380981,
+          "accepted": 0,
+          "proposed": 0,
+          "n_samples": 3000,
+          "n_chains": 300,
+          "chain_len": 10
+        }
+      ],
+      "accept_rate": 0.47046296296296297,
+      "n_accept": 5081,
+      "n_proposals": 10800,
+      "n_chains": 300,
+      "chain_len": 10,
+      "n_level_actual": 3000,
+      "seed": 20260663
+    },
+    "subsim_gamma_verified": {
+      "seed": 20260626,
+      "n_level": 3000,
+      "n_chains": 300,
+      "chain_len": 10,
+      "n_eval": 16500,
+      "n_levels": 6,
+      "pf": 5.7566666666666694e-06,
+      "beta": 4.386605500356064,
+      "cov_gamma0": 0.12347350105292217,
+      "cov_with_gamma": 0.21084323055991974,
+      "accept_rate": 0.43622222222222223,
+      "n_accept": 5889,
+      "n_proposals": 13500,
+      "levels": [
+        {
+          "level": 0,
+          "threshold": 4364.98395578047,
+          "p_cond": 0.1,
+          "n_fail": 300,
+          "gamma": 0.0,
+          "n_chains": 300,
+          "chain_len": 10
+        },
+        {
+          "level": 1,
+          "threshold": 2437.5204684200935,
+          "p_cond": 0.1,
+          "n_fail": 300,
+          "gamma": 2.318518518518518,
+          "n_chains": 300,
+          "chain_len": 10
+        },
+        {
+          "level": 2,
+          "threshold": 1360.3492116254165,
+          "p_cond": 0.1,
+          "n_fail": 300,
+          "gamma": 2.1925925925925918,
+          "n_chains": 300,
+          "chain_len": 10
+        },
+        {
+          "level": 3,
+          "threshold": 643.1814140084762,
+          "p_cond": 0.1,
+          "n_fail": 300,
+          "gamma": 2.4592592592592593,
+          "n_chains": 300,
+          "chain_len": 10
+        },
+        {
+          "level": 4,
+          "threshold": 114.82281320253105,
+          "p_cond": 0.1,
+          "n_fail": 300,
+          "gamma": 2.4148148148148145,
+          "n_chains": 300,
+          "chain_len": 10
+        },
+        {
+          "level": 5,
+          "threshold": 0.0,
+          "p_cond": 0.5756666666666667,
+          "n_fail": 1727,
+          "gamma": 4.2880888581200285
+        }
+      ]
+    },
+    "cov_note": "SubSim cov_approx uses the recorded within-level chain factors (1 + gamma). It omits between-level dependence. The empirical COV in replication uses 32 independent runs.",
+    "replication": {
+      "empirical_cov": 0.3172452606152627,
+      "mean_pf": 5.797812500000002e-06,
+      "mean_chain_cov": 0.21295870042561832,
+      "n_level": 3000,
+      "proposal_std": 1.0,
+      "p0": 0.1,
+      "runs": [
+        {
+          "seed": 73001,
+          "pf": 6.350000000000003e-06,
+          "cov_approx": 0.2170682635422831,
+          "n_accept": 5822,
+          "n_proposals": 13500
+        },
+        {
+          "seed": 73002,
+          "pf": 4.353333333333335e-06,
+          "cov_approx": 0.21362920808464475,
+          "n_accept": 5790,
+          "n_proposals": 13500
+        },
+        {
+          "seed": 73003,
+          "pf": 4.203333333333335e-06,
+          "cov_approx": 0.21328269785677573,
+          "n_accept": 5845,
+          "n_proposals": 13500
+        },
+        {
+          "seed": 73004,
+          "pf": 4.960000000000002e-06,
+          "cov_approx": 0.2062672788180874,
+          "n_accept": 5819,
+          "n_proposals": 13500
+        },
+        {
+          "seed": 73005,
+          "pf": 3.6800000000000016e-06,
+          "cov_approx": 0.21016204952736278,
+          "n_accept": 5920,
+          "n_proposals": 13500
+        },
+        {
+          "seed": 73006,
+          "pf": 4.876666666666669e-06,
+          "cov_approx": 0.21509663028743478,
+          "n_accept": 5846,
+          "n_proposals": 13500
+        },
+        {
+          "seed": 73007,
+          "pf": 4.776666666666669e-06,
+          "cov_approx": 0.21841244509944024,
+          "n_accept": 5802,
+          "n_proposals": 13500
+        },
+        {
+          "seed": 73008,
+          "pf": 6.0200000000000025e-06,
+          "cov_approx": 0.2145432775237518,
+          "n_accept": 5797,
+          "n_proposals": 13500
+        },
+        {
+          "seed": 73009,
+          "pf": 4.060000000000002e-06,
+          "cov_approx": 0.2128509124530077,
+          "n_accept": 5748,
+          "n_proposals": 13500
+        },
+        {
+          "seed": 73010,
+          "pf": 6.2800000000000026e-06,
+          "cov_approx": 0.21381031271871467,
+          "n_accept": 5987,
+          "n_proposals": 13500
+        },
+        {
+          "seed": 73011,
+          "pf": 5.516666666666668e-06,
+          "cov_approx": 0.2111577436558725,
+          "n_accept": 5783,
+          "n_proposals": 13500
+        },
+        {
+          "seed": 73012,
+          "pf": 9.363333333333337e-06,
+          "cov_approx": 0.21215274416714366,
+          "n_accept": 5860,
+          "n_proposals": 13500
+        },
+        {
+          "seed": 73013,
+          "pf": 5.4000000000000025e-06,
+          "cov_approx": 0.21424914879524698,
+          "n_accept": 5868,
+          "n_proposals": 13500
+        },
+        {
+          "seed": 73014,
+          "pf": 4.236666666666669e-06,
+          "cov_approx": 0.21293955130472628,
+          "n_accept": 5881,
+          "n_proposals": 13500
+        },
+        {
+          "seed": 73015,
+          "pf": 5.843333333333336e-06,
+          "cov_approx": 0.21593988257711585,
+          "n_accept": 5837,
+          "n_proposals": 13500
+        },
+        {
+          "seed": 73016,
+          "pf": 4.933333333333336e-06,
+          "cov_approx": 0.21024441699374372,
+          "n_accept": 5843,
+          "n_proposals": 13500
+        },
+        {
+          "seed": 73017,
+          "pf": 6.566666666666669e-06,
+          "cov_approx": 0.214213918358171,
+          "n_accept": 5761,
+          "n_proposals": 13500
+        },
+        {
+          "seed": 73018,
+          "pf": 3.766666666666668e-06,
+          "cov_approx": 0.20961863628237443,
+          "n_accept": 5819,
+          "n_proposals": 13500
+        },
+        {
+          "seed": 73019,
+          "pf": 7.870000000000004e-06,
+          "cov_approx": 0.21087501943580075,
+          "n_accept": 5950,
+          "n_proposals": 13500
+        },
+        {
+          "seed": 73020,
+          "pf": 5.190000000000002e-06,
+          "cov_approx": 0.21002019507238262,
+          "n_accept": 5822,
+          "n_proposals": 13500
+        },
+        {
+          "seed": 73021,
+          "pf": 7.22666666666667e-06,
+          "cov_approx": 0.21049765195418127,
+          "n_accept": 5792,
+          "n_proposals": 13500
+        },
+        {
+          "seed": 73022,
+          "pf": 3.806666666666668e-06,
+          "cov_approx": 0.2134733919569284,
+          "n_accept": 5797,
+          "n_proposals": 13500
+        },
+        {
+          "seed": 73023,
+          "pf": 6.700000000000004e-06,
+          "cov_approx": 0.20880693624813101,
+          "n_accept": 5981,
+          "n_proposals": 13500
+        },
+        {
+          "seed": 73024,
+          "pf": 1.0800000000000003e-05,
+          "cov_approx": 0.21925543595821298,
+          "n_accept": 5065,
+          "n_proposals": 10800
+        },
+        {
+          "seed": 73025,
+          "pf": 4.700000000000002e-06,
+          "cov_approx": 0.2116366245764888,
+          "n_accept": 5829,
+          "n_proposals": 13500
+        },
+        {
+          "seed": 73026,
+          "pf": 1.0100000000000003e-05,
+          "cov_approx": 0.21354145282454026,
+          "n_accept": 4994,
+          "n_proposals": 10800
+        },
+        {
+          "seed": 73027,
+          "pf": 3.840000000000001e-06,
+          "cov_approx": 0.21328091577891778,
+          "n_accept": 5790,
+          "n_proposals": 13500
+        },
+        {
+          "seed": 73028,
+          "pf": 6.740000000000003e-06,
+          "cov_approx": 0.21587118802477748,
+          "n_accept": 5935,
+          "n_proposals": 13500
+        },
+        {
+          "seed": 73029,
+          "pf": 6.79666666666667e-06,
+          "cov_approx": 0.21646523467815726,
+          "n_accept": 5825,
+          "n_proposals": 13500
+        },
+        {
+          "seed": 73030,
+          "pf": 6.130000000000002e-06,
+          "cov_approx": 0.21064344573402444,
+          "n_accept": 5872,
+          "n_proposals": 13500
+        },
+        {
+          "seed": 73031,
+          "pf": 3.4900000000000013e-06,
+          "cov_approx": 0.21296342712074515,
+          "n_accept": 5745,
+          "n_proposals": 13500
+        },
+        {
+          "seed": 73032,
+          "pf": 6.953333333333337e-06,
+          "cov_approx": 0.2117083762106,
+          "n_accept": 5869,
+          "n_proposals": 13500
+        }
+      ]
+    }
+  },
+  "sigma_diag": {
+    "sigs": [
+      0.5,
+      0.75,
+      1.0,
+      1.25,
+      1.5,
+      1.8
+    ],
+    "ess": [
+      130.49561509421386,
+      796.942674193509,
+      2095.4981421124994,
+      1350.518483879188,
+      651.8618521145988,
+      273.68134785456095
+    ],
+    "cov_pct": [
+      8.71603839520683,
+      3.4470392297395276,
+      2.026263071979031,
+      2.5958324582552104,
+      3.830794357641549,
+      5.989538270795485
+    ]
+  },
+  "subsim_uncertainty_note": "Explicit replacement runs. Within-level corrections omit between-level dependence. Empirical COV = sample SD / mean over 32 fresh seeds. Level counts describe outgoing proposals. See scripts/rebuild_sus.py."
+}

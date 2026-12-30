@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mc-civil"
+version = "1.5.0"
+description = "Monte Carlo Simulation for Civil and Structural Engineers — Companion Library"
+readme = "README.md"
+license = {file = "LICENSE"}
+authors = [{name = "Nguyen Phu Hoang"}]
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.26,<3.0",
+    "scipy>=1.15,<2.0",
+    "matplotlib>=3.8,<4.0",
+]
+
+[project.optional-dependencies]
+surrogate = ["scikit-learn>=1.4,<2.0"]
+dev = ["scikit-learn>=1.4,<2.0", "pytest>=7.0", "pymupdf>=1.24"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

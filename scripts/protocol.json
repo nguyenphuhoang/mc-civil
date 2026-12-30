@@ -1,0 +1,52 @@
+{
+  "id": "R4-26-confirm-01",
+  "problem": "g=2.5-sum(U)/sqrt(d), independent standard normal inputs; Pf=Phi(-2.5)",
+  "method": "Installed mc_civil 1.5.0 public run_subset_simulation. No transformations patched. No pilot seeds reused. One run for each seed and dimension in each range. No trimming or replacement.",
+  "p0": 0.1,
+  "proposal_std": 1,
+  "max_levels": 12,
+  "relative_margin": 0.01,
+  "family_alpha": 0.05,
+  "primary_n": 16000,
+  "primary_rule": "Each two-sided Student t interval for the mean must be wholly inside the relative margin about the reference, Bonferroni adjusted across both primary dimensions. All runs must converge with finite results and exact intermediate counts. Do not infer zero bias or guarantee any single estimate.",
+  "rationale": "A project-specific accuracy budget for the analytic benchmark. A 1% systematic shift consumes one fifth of a 5% relative Monte Carlo precision target. No claim that this is an external standard or applies to a field case.",
+  "historical": "Keep all twelve original fixtures and original R4 tests immutable. Require matching Pf/COV/work on eight unchanged fixtures. Independently reconstruct and confirm retained mass for the other four. Require discrete tests to pass. Replay all four Chapter 6 cases and their replicates.",
+  "cohorts": [
+    {
+      "d": 1,
+      "n": 16000,
+      "start": 461000,
+      "count": 4096
+    },
+    {
+      "d": 3,
+      "n": 16000,
+      "start": 471000,
+      "count": 4096
+    },
+    {
+      "d": 1,
+      "n": 1000,
+      "start": 481000,
+      "count": 1024
+    },
+    {
+      "d": 3,
+      "n": 1000,
+      "start": 491000,
+      "count": 1024
+    },
+    {
+      "d": 1,
+      "n": 4000,
+      "start": 501000,
+      "count": 1024
+    },
+    {
+      "d": 3,
+      "n": 4000,
+      "start": 511000,
+      "count": 1024
+    }
+  ]
+}
